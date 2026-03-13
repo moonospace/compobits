@@ -22,7 +22,7 @@
     "@types/node": "^25.0.2",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
-    "@vitejs/plugin-react": "^5.1.2",
+    "@vitejs/plugin-react": "^6.0.1",
     "tailwindcss": "^4.1.18",
     "typescript": "^5.7.2",
     "ultracite": "6.4.1",
